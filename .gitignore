@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit these)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# AIOS Framework - Generated/Runtime
+.aios-core/.session/
+.aios-core/manifests/*.csv
+.aios-core/core/registry/service-registry.json
+.aios/reports/
+.aios/temp-*.js
+.ai/
+
+# AIOS Installation artifacts
+.aios-install.log
+.aios-install.log.*
+.aios-backup/
+.aios-core.backup*/
+
+# Private keys and secrets
+
+
+# Private keys and certificates
+*.key
+*.pem
+*.secret
+*.credentials
+
+# Build/Coverage
+coverage/
+build/
+outputs/
